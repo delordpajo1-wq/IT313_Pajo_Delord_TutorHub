@@ -1,0 +1,128 @@
+import { TutoringSession } from '@/types/tutoring';
+
+// Approximate campus location used for check-in distance checks.
+const CAMPUS_LAT = 8.579;
+const CAMPUS_LNG = 124.788;
+
+export const SAMPLE_SESSIONS: TutoringSession[] = [
+  {
+    id: 1,
+    subject: 'Data Structures',
+    tutor: 'Ana Cruz',
+    course: 'BSIT 4',
+    category: 'Programming',
+    schedule: 'Mon & Wed, 3:00 PM - 4:30 PM',
+    room: 'Lab 2',
+    description:
+      'Review arrays, linked lists, stacks, queues and trees with guided practice problems.',
+    seats: 8,
+    color: '#2563EB',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 2,
+    subject: 'Calculus 1',
+    tutor: 'Miguel Santos',
+    course: 'BSCE 3',
+    category: 'Math',
+    schedule: 'Tue & Thu, 2:00 PM - 3:30 PM',
+    room: 'Room 204',
+    description:
+      'Limits, derivatives and basic integration with step-by-step worked examples.',
+    seats: 10,
+    color: '#7C3AED',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 3,
+    subject: 'Web Development',
+    tutor: 'Lea Ramos',
+    course: 'BSIT 3',
+    category: 'Programming',
+    schedule: 'Fri, 1:00 PM - 4:00 PM',
+    room: 'Lab 3',
+    description:
+      'HTML, CSS and JavaScript fundamentals through small hands-on web projects.',
+    seats: 12,
+    color: '#2563EB',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 4,
+    subject: 'General Physics',
+    tutor: 'Carlo Reyes',
+    course: 'BSEE 4',
+    category: 'Science',
+    schedule: 'Mon & Wed, 10:00 AM - 11:30 AM',
+    room: 'Room 105',
+    description:
+      'Mechanics, kinematics and basic electricity with lab-style problem solving.',
+    seats: 9,
+    color: '#059669',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 5,
+    subject: 'Technical Writing',
+    tutor: 'Bea Lim',
+    course: 'BSEd 4',
+    category: 'Languages',
+    schedule: 'Tue, 4:00 PM - 5:30 PM',
+    room: 'Room 201',
+    description:
+      'Improve reports, proposals and research papers with clear academic writing.',
+    seats: 15,
+    color: '#D97706',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 6,
+    subject: 'Accounting Basics',
+    tutor: 'Paolo Tan',
+    course: 'BSBA 3',
+    category: 'Business',
+    schedule: 'Thu, 3:00 PM - 5:00 PM',
+    room: 'Room 302',
+    description:
+      'Journal entries, ledgers and basic financial statements for beginners.',
+    seats: 11,
+    color: '#DC2626',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 7,
+    subject: 'Discrete Math',
+    tutor: 'Nina Flores',
+    course: 'BSCS 4',
+    category: 'Math',
+    schedule: 'Wed, 2:00 PM - 4:00 PM',
+    room: 'Room 203',
+    description:
+      'Logic, sets, relations, functions and introductory graph theory concepts.',
+    seats: 10,
+    color: '#7C3AED',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+  {
+    id: 8,
+    subject: 'Database Systems',
+    tutor: 'Ivan Garcia',
+    course: 'BSIT 4',
+    category: 'Programming',
+    schedule: 'Sat, 9:00 AM - 12:00 PM',
+    room: 'Lab 1',
+    description:
+      'Relational design, SQL queries and normalization with practical exercises.',
+    seats: 8,
+    color: '#2563EB',
+    latitude: CAMPUS_LAT,
+    longitude: CAMPUS_LNG,
+  },
+];
